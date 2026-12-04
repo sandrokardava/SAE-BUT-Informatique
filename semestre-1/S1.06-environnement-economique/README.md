@@ -1,6 +1,6 @@
 # S1.06 – Environnement économique : l'empreinte numérique de LVMH
 
-**Semestre 1 · Rapport et présentation vidéo**
+**Semestre 1 · Équipe de 4 · Rapport et présentation vidéo**
 
 ## Le sujet
 

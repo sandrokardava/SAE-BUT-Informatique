@@ -12,6 +12,9 @@ Développer en Java un jeu de type *Wordle* jouable dans le terminal. Le joueur 
 
 ## Ce que nous avons réalisé
 
+La conception et le code ont été faits à deux, en avançant ensemble sur chaque partie (programmation en binôme).
+
+
 - Une **conception orientée objet** en 10 classes, documentée par un diagramme UML.
 - Une **interface `WordRepository`** avec deux implémentations :
   - `WordRepositoryAleatoire` tire un mot au hasard dans un fichier JSON de mots ;

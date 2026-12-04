@@ -23,7 +23,7 @@ pip install jupyter
 jupyter notebook choixpeau.ipynb
 ```
 
-Les questions 6 et 7 lisent deux fichiers placés dans ce dossier : `affectation_premiere_annee.json` (fourni) et `questionnaire_premiere_annee.txt` (le fichier de réponses à 4 questions fourni avec le sujet).
+Les données sont dans ce dossier : `questionnaire_premiere_annee.txt` (réponses des 124 élèves) et `affectation_premiere_annee.json` (affectation officielle du choixpeau).
 
 ## Compétences mobilisées
 

@@ -27,13 +27,14 @@ Chaque SAÉ correspond à une compétence du BUT Informatique : C1 Réaliser, C2
 | [S1.03](semestre-1/S1.03-installation-poste-dev) | Installation d'un poste de développement Linux | C3 | Linux, Apache, PHP, PostgreSQL | Individuel |
 | [S1.04](semestre-1/S1.04-base-de-donnees-baignade) | Base de données de la qualité des eaux de baignade 2024 | C4 | PostgreSQL, SQL, DB Designer | Individuel |
 | [S1.05](semestre-1/S1.05-recueil-de-besoins) | Recueil de besoins sur la réussite des étudiants | C5 | Questionnaire, entretiens, personas | Équipe de 5 |
-| [S1.06](semestre-1/S1.06-environnement-economique) | Empreinte numérique de LVMH | C6 | Analyse, rédaction | — |
+| [S1.06](semestre-1/S1.06-environnement-economique) | Empreinte numérique de LVMH | C6 | Analyse, rédaction | Équipe de 4 |
 
 ### Semestre 2
 
 | SAÉ | Projet | Compétence | Technologies | Équipe |
 | --- | --- | --- | --- | --- |
 | [S2.01](semestre-2/S2.01-find-my-word) | Find My Word : jeu de type Wordle | C1 | Java, POO, UML | Binôme |
+| [S2.02](semestre-2/S2.02-exploration-algorithmique) | Représentation de l'ensemble de Mandelbrot avec les nombres complexes | C2 | Python, Matplotlib | Individuel |
 | [S2.03](semestre-2/S2.03-installation-services-reseau) | Serveur LAMP | C3 | Linux, Apache, MariaDB, PHP | Individuel |
 | [S2.04](semestre-2/S2.04-fueldata) | FuelData : analyse des prix des carburants | C4 | PostgreSQL, Python, Grafana | Équipe de 3 |
 | [S2.05](semestre-2/S2.05-gestion-de-projet) | Gestion de projet d'une journée sur le numérique responsable | C5 | Cadrage, Gantt, budget | Binôme |
