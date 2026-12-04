@@ -1,0 +1,21 @@
+# Système
+.DS_Store
+__MACOSX/
+Thumbs.db
+
+# Java
+bin/
+*.class
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Fichiers générés par les tests
+semestre-1/S1.01-choixpeau-implementation/test_*.txt
+semestre-1/S1.02-comparaison-algorithmes/test_*.txt
+
+# Données locales
+*.env
